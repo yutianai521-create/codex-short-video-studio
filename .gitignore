@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+outputs/
+media/*
+!media/?????.txt
+*.mp4
+*.mov
+*.mp3
+*.wav
