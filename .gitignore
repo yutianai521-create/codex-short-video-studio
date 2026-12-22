@@ -4,7 +4,7 @@ __pycache__/
 .env*
 outputs/
 media/*
-!media/?????.txt
+!media/素材放这里.txt
 *.mp4
 *.mov
 *.mp3
